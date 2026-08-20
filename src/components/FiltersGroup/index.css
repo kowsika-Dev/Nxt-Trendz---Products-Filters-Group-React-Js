@@ -1,0 +1,89 @@
+.filters-group-container {
+  margin-top: 16px;
+}
+
+@media screen and (min-width: 768px) {
+  .filters-group-container {
+    width: 30%;
+    max-width: 350px;
+    margin-top: 48px;
+    flex-shrink: 0;
+  }
+}
+
+/* Write your CSS here */
+.category-name {
+  color: #64748b;
+  font-family: 'Roboto';
+  font-size: 16px;
+}
+
+.active-category-name {
+  color: #0967d2;
+}
+
+.list-item {
+  display: flex;
+  flex-direction: column;
+}
+
+.button-content {
+  display: flex;
+  flex-direction: row;
+  background-color: transparent;
+  border: none;
+  outline: none;
+}
+
+.filter-list {
+  display: flex;
+  flex-direction: column;
+}
+
+.star-icon {
+  height: 20px;
+  margin-top: 10px;
+}
+
+.star-image-content {
+  font-size: 12px;
+}
+
+.active {
+  color: blue;
+}
+
+.search-bar {
+  width: 100%;
+  display: flex;
+  justify-content: space-between;
+  align-items: center;
+  padding: 3px 10px;
+  background-color: #f1f5f9;
+  border-radius: 8px;
+}
+.search-input {
+  flex-grow: 1;
+  font-family: 'Roboto';
+  font-size: 14px;
+  padding: 5px;
+  padding-left: 8px;
+  color: #12022f;
+  cursor: pointer;
+  outline: none;
+  border: none;
+  background-color: transparent;
+  font-weight: 500;
+  height: 35px;
+}
+.search-icon {
+  width: 18px;
+  height: 18px;
+}
+
+.clear-filters-btn {
+  background-color: transparent;
+  border: 1px solid blue;
+  padding: 10px;
+  border-radius: 5px;
+}
